@@ -87,3 +87,8 @@ screenshots/
 ## Team
 
 - Seif ElDin Haytham
+- Ziad Ramy Fekry
+- Ahmed Hatem
+- Abdelrahman Ahmed Mohammed
+- Ahmed Adel ElSayed
+- Hazem Ahmed Hamed

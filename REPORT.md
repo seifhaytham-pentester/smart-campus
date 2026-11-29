@@ -1,7 +1,7 @@
 # Smart Campus: Project Report
 
 **Course:** Mobile Computing, Fall 2026
-**Team:** Seif ElDin Haytham
+**Team:** Seif ElDin Haytham, Ziad Ramy Fekry, Ahmed Hatem, Abdelrahman Ahmed Mohammed, Ahmed Adel ElSayed, Hazem Ahmed Hamed
 **Repository:** https://github.com/seifhaytham-pentester/smart-campus
 
 ---
